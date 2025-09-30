@@ -1,0 +1,14 @@
+{
+  "name": "aws-practice-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --conditions=default",
+    "package": "mkdir -p ../../dist && zip -rq ../../dist/backend.zip index.js node_modules package.json package-lock.json",
+    "prepare": "npm ci || npm install"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ssm": "^3.669.0"
+  }
+}
